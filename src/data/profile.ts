@@ -11,15 +11,15 @@ export type Profile = {
   links: LinkItem[];
 };
 
-// 프로필과 링크는 여기만 고치면 됩니다.
+// TODO: 아래는 보여주기용 더미 값입니다. 실제 내용으로 바꿔 주세요.
+// 사진은 public/ 폴더에 넣고 "/파일이름.jpg" 형태로 적으면 됩니다.
 export const profile: Profile = {
   name: "홍길동",
   bio: "세계 최강 바이브 코더",
-  avatarUrl: "",
+  avatarUrl: "/avatar-placeholder.svg",
   links: [
-    { title: "GitHub", url: "https://github.com" },
-    { title: "블로그", url: "https://example.com/blog" },
-    { title: "포트폴리오", url: "https://example.com/portfolio" },
-    { title: "이메일 보내기", url: "mailto:hello@example.com" },
+    { title: "GitHub", url: "https://github.com/username" },
+    { title: "LinkedIn", url: "https://www.linkedin.com/in/username" },
+    { title: "Blog", url: "https://example.com" },
   ],
 };
