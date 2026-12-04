@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4f6f3;
+  --foreground: #1f2a1f;
+  --card: #ffffff;
+  --muted: #5f6b5f;
+  --accent: #2f7d4a;
+  --line: #dfe5dd;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #141814;
+    --foreground: #e8ede7;
+    --card: #1e241e;
+    --muted: #9aa69a;
+    --accent: #6cc28a;
+    --line: #2c352c;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-line: var(--line);
+  --font-sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
