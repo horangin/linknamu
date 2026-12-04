@@ -1,4 +1,6 @@
 export type LinkItem = {
+  /** 클릭 수를 저장할 때 쓰는 고유 키입니다. 한 번 정하면 바꾸지 마세요. */
+  id: string;
   title: string;
   url: string;
 };
@@ -18,8 +20,8 @@ export const profile: Profile = {
   bio: "풀스택 개발자 | 최근에 AI 모델 개발을 많이 했어요",
   avatarUrl: "https://placehold.co/224x224/orange/white",
   links: [
-    { title: "GitHub", url: "https://github.com/username" },
-    { title: "LinkedIn", url: "https://www.linkedin.com/in/username" },
-    { title: "Blog", url: "https://example.com" },
+    { id: "github", title: "GitHub", url: "https://github.com/username" },
+    { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com/in/username" },
+    { id: "blog", title: "Blog", url: "https://example.com" },
   ],
 };

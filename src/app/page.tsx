@@ -1,4 +1,5 @@
 import { profile } from "@/data/profile";
+import LinkCards from "@/components/LinkCards";
 
 export default function Home() {
   const { name, bio, avatarUrl, links } = profile;
@@ -30,22 +31,7 @@ export default function Home() {
       <p className="mt-4 text-center text-lg text-muted">{bio}</p>
 
       {/* 링크카드 목록 */}
-      <ul className="mt-10 flex w-full flex-col gap-8">
-        {links.map((link) => {
-          const external = !link.url.startsWith("mailto:");
-          return (
-            <li key={link.url}>
-              <a
-                href={link.url}
-                {...(external && { target: "_blank", rel: "noopener noreferrer" })}
-                className="flex h-16 items-center justify-center rounded-xl border-2 border-foreground bg-card px-5 font-medium transition hover:-translate-y-0.5 hover:border-accent hover:text-accent focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-accent"
-              >
-                {link.title}
-              </a>
-            </li>
-          );
-        })}
-      </ul>
+      <LinkCards links={links} />
     </main>
   );
 }
