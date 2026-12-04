@@ -24,7 +24,7 @@ export default function Home() {
       )}
 
       {/* 이름 */}
-      <h1 className="mt-16 text-xl font-semibold">{name}</h1>
+      <h1 className="mt-16 text-xl font-bold">{name}</h1>
 
       {/* 한줄소개 */}
       <p className="mt-4 text-center text-lg text-muted">{bio}</p>
